@@ -67,7 +67,9 @@ Assuming that the form being submitted contains the fields you wish to include i
 1. Find your Form ID (fid), e.g. 1
 2. For your Entry ID (lid) use [id].
 3. Choose your template, e.g. default-template.php
-4. Under your form settings, change On Submit to Display Message, and add a hyperlink using the *[pdf]* shortcode, or with the following link format if you wish to customize it using additional classes or markup: *<a href="https://example.com/?pdf=1&fid=1&lid=[id]&template=default-template.php">PDF</a>*. See [link features and limitations](#link-features-and-limitations) below.
+4. Under your form settings, change On Submit to Display Message, and add a hyperlink using the *[pdf]* shortcode, or with the following link format if you wish to customize it using additional classes or markup: 
+*`<a href="https://example.com/?pdf=1&fid=1&lid=[id]&template=default-template.php">PDF</a>`
+* See [link features and limitations](#link-features-and-limitations) below.
 
 To prevent unwanted users accessing sensitive data each PDF displayed using this method will check two things:
 1.  If the user is logged in and has read privileges of Formidable Pro entries, or
