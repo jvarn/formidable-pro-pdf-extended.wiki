@@ -27,7 +27,7 @@ mPDF supports the following features:
 * UTF-8 encoded HTML
 * Better system resource handling
 
-To see exactly what mPDF is capable of view the [custom template examples](#templates-intro) below.
+To see exactly what mPDF is capable of view the [custom template examples](#included-templates) below.
 
 ## Requirements
 Formidable Pro PDF Extended has the following conditions that must be met to use the package:
