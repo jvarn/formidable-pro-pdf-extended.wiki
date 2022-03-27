@@ -65,7 +65,7 @@ It is very easy to generate PDFs and have them attached to a Formidable Forms Pr
 ```
 Assuming that the form being submitted contains the fields you wish to include in the PDF, and therefore that the Entry is the one currently being submitted:
 1. Find your Form ID (fid), e.g. 1
-2. For your Entry ID (lid) use [id].
+2. For your Entry ID (lid) use [id]. _Note: l in lid stands for Lead and was Gravity Forms terminology for Entry._
 3. Choose your template, e.g. default-template.php
 4. Under your form settings, change On Submit to Display Message, and add a hyperlink using the *[pdf]* shortcode, or with the following link format if you wish to customize it using additional classes or markup: 
 *`<a href="https://example.com/?pdf=1&fid=1&lid=[id]&template=default-template.php">PDF</a>`
