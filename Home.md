@@ -51,7 +51,7 @@ Formidable Pro PDF Extended has the following conditions that must be met to use
 2.  Open the PDF tab under the Formidable Forms Global Settings sub-menu.
 3.  Click on Initialize Plugin to perform initial setup. As this copies the required templates and configuration files into your current theme folder, it is recommended to use a [child theme](https://developer.wordpress.org/themes/advanced-topics/child-themes/).
 4.  Open up */wp-content/themes/%ACTIVE_THEME%/FORMIDABLE_PDF_TEMPLATES/configuration.php* and configure accordingly. The configuration section below will aid you setting up the plugin.
-5.  If you want to use a custom template to generate your PDFs then [see our comprehensive guide to building a PDF template](#templates-intro).
+5.  If you want to use a custom template to generate your PDFs then [see our comprehensive guide to building a PDF template](#custom-templates).
  
 ### Basic Usage
 It is very easy to generate PDFs and have them attached to a Formidable Forms Pro action or notification. ~~The following will send the default PDF template to all form notifications.~~ Automatically adding to notifications through the configuration file doesn't work. Steps for adding through the Formidable Forms GUI is described below.
