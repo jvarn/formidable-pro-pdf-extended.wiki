@@ -559,7 +559,7 @@ Like the CSS table ‘rotate’ property, positioned elements can also be rotate
 
 **Notes:** 
 * The width set doesn’t include padding, margin or border so if you have two floats with width=50% and either of them has padding, margin or border, they will not fit side by side on the page.
-* The CSS property ‘clear’ can be set on all block elements and <hr> or <br >.
+* The CSS property ‘clear’ can be set on all block elements and `<hr>` or `<br >`.
 * Please see the mPDF Documentation for more information:
     * [CSS Floats](https://mpdf.github.io/what-else-can-i-do/floating-blocks.html)
     * [CSS Fixed Positioning](https://mpdf.github.io/what-else-can-i-do/fixed-position-blocks.html)
