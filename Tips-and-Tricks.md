@@ -18,7 +18,7 @@ $certificatekey = htmlspecialchars( $_GET['certificatekey'] );
 // or perhaps put the [key] into a View with an appropriate filter, and use:
 $certificatekey = FrmViewsDisplaysController::get_shortcode( array( 'id' => 000 ) ); // where 000 is the view id
 ```
-2. Create a view that displays the _Certificate Valid_ message and filter it by entry key and `[get param=certificatekey]'.
+2. Create a view that displays the _Certificate Valid_ message and filter it by entry key and `[get param=certificatekey]`.
 3. Insert that view into a page, e.g. `Certificate Authenticator`
 4. Insert the QR code into your template using `do_shortcode` as follows:
 ```
